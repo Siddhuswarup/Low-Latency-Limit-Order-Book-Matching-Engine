@@ -1,0 +1,7 @@
+/build/
+out/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+events.bin
