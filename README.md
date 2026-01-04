@@ -1,4 +1,11 @@
-# lob_hft - Low latency limit order book + matching engine (C++20)
+# Low-Latency Limit Order Book + Matching Engine (C++20)
+
+## Quick demo
+```powershell
+.\build\Release\lob_tests.exe
+.\build\Release\lob_bench.exe --mode bench --events events.bin --ops 200000 --cancel_ratio 0.05 --seed 1
+.\build\Release\lob_bench.exe --mode replay --events events.bin
+
 
 Build (Windows/MSVC):
   cd "E:\cpp projects\lob_hft"
